@@ -27,7 +27,7 @@ The interface is in Russian.
 - Files are kept in the browser (IndexedDB): File Explorer with drag and drop, cut and paste, import from disk, a preview pane, and a Recycle Bin.
 - Apps: Notepad, Calculator, Settings (theme, accent colour, wallpaper, transparency, time format for the whole system), Browser with built-in pages, Photos, Media Player (synthesised music), Clock, Weather (demo data), Terminal, Paint and Messenger.
 - **Games:** the ten games of the [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) collection
-  open in a window: Cube World, Blockcity, Operation: Perimeter, Horizon Drift, Dino Run, Jump Jump,
+  open in a window: Cube World, Blockcity, Operation: Perimeter, Dino Run, Jump Jump,
   Hot Jungle, Space Gun, Falling Blocks and Sudoku. Each is its own repository: on GitHub Pages the
   window loads `../../<repository>/` of the same site (for example
   [AlexMine](https://alexalesha.github.io/AlexMine/)). Locally, clone the game repositories next to
