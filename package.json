@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "A Windows 11 style desktop shell that runs in the browser (fan-made interface concept, not affiliated with Microsoft)",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/WindowsDemo/",
+  "homepage": "https://mechtafork.github.io/WindowsDemo/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ALEXalesha/WindowsDemo.git"
+    "url": "git+https://github.com/MechtaFork/WindowsDemo.git"
   },
   "scripts": {
     "test": "playwright test",

@@ -4,9 +4,9 @@
 
 **A Windows 11 style desktop shell that runs entirely in the browser: no server, no internet, no images or fonts from the original system. Icons, wallpapers and apps are drawn by code in this repository.**
 
-[**▶ Open online →**](https://alexalesha.github.io/WindowsDemo/) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
+[**▶ Open online →**](https://mechtafork.github.io/WindowsDemo/) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://alexalesha.github.io/WindowsDemo/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://mechtafork.github.io/WindowsDemo/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, testing and decisions - Alexey.
 
@@ -26,11 +26,11 @@ The interface is in Russian.
 - Start menu with search, all apps and a Games folder; taskbar with clock and tray.
 - Files are kept in the browser (IndexedDB): File Explorer with drag and drop, cut and paste, import from disk, a preview pane, and a Recycle Bin.
 - Apps: Notepad, Calculator, Settings (theme, accent colour, wallpaper, transparency, time format for the whole system), Browser with built-in pages, Photos, Media Player (synthesised music), Clock, Weather (demo data), Terminal, Paint and Messenger.
-- **Games:** the ten games of the [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) collection
+- **Games:** the ten games of the [Hub](https://github.com/MechtaFork/MechtaFork.github.io) collection
   open in a window: Cube World, Blockcity, Operation: Perimeter, Dino Run, Jump Jump,
   Hot Jungle, Space Gun, Falling Blocks and Sudoku. Each is its own repository: on GitHub Pages the
   window loads `../../<repository>/` of the same site (for example
-  [AlexMine](https://alexalesha.github.io/AlexMine/)). Locally, clone the game repositories next to
+  [AlexMine](https://mechtafork.github.io/AlexMine/)). Locally, clone the game repositories next to
   this one. A game in a minimised or inactive window is paused (the protocol is in
   `_os-shared/README.md`).
 
@@ -58,7 +58,7 @@ they are skipped. Mouse capture in the tests is always a stub. `npm run screensh
 
 ## History
 
-The shell was made in the [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) collection (folders `web/win11_3` and `web/_os-shared`). This repository carries it with its commit history, starting after the first raw import (it still had a four-square boot logo like the Windows one); the start page, the games table for the separately published games and the tests were added for this publication.
+The shell was made in the [Hub](https://github.com/MechtaFork/MechtaFork.github.io) collection (folders `web/win11_3` and `web/_os-shared`). This repository carries it with its commit history, starting after the first raw import (it still had a four-square boot logo like the Windows one); the start page, the games table for the separately published games and the tests were added for this publication.
 
 ## Licence
 
